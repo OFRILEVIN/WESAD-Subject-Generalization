@@ -1,0 +1,8 @@
+{
+  "window_seconds": 30,
+  "include_respiration": false,
+  "models": ["logreg", "mlp"],
+  "protocols": ["loso", "random"],
+  "seeds": [0, 1, 2, 3, 4],
+  "random_test_size": 0.2
+}

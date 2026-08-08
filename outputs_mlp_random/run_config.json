@@ -1,0 +1,34 @@
+{
+  "features": {
+    "window_seconds": 30,
+    "include_respiration": false,
+    "eda_lowpass_hz": 1.0,
+    "eda_tonic_lowpass_hz": 0.05,
+    "bvp_frequency_low_hz": 0.5,
+    "bvp_frequency_high_hz": 4.0
+  },
+  "model": {
+    "models": [
+      "mlp"
+    ],
+    "seeds": [
+      0
+    ],
+    "mlp_hidden_layers": [
+      64,
+      32
+    ],
+    "mlp_alpha": 0.0001,
+    "mlp_learning_rate": 0.001,
+    "mlp_batch_size": 32,
+    "mlp_max_iter": 150,
+    "mlp_patience": 15
+  },
+  "evaluation": {
+    "protocols": [
+      "random"
+    ],
+    "random_test_size": 0.2,
+    "random_split_seed": 42
+  }
+}

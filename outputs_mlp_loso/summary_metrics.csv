@@ -1,0 +1,2 @@
+model,protocol,n_folds,accuracy_mean,accuracy_std,balanced_accuracy_mean,balanced_accuracy_std,macro_precision_mean,macro_precision_std,macro_recall_mean,macro_recall_std,macro_f1_mean,macro_f1_std,weighted_f1_mean,weighted_f1_std
+mlp,loso,15,0.6776957595394795,0.1741245751020224,0.6138304969883918,0.17211347862446658,0.6616916098476987,0.18427719347613222,0.6138304969883918,0.17211347862446658,0.589015091192917,0.18867669084016908,0.6527143211916824,0.17756259795695603

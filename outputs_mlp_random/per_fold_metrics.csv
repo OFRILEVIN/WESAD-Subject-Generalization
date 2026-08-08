@@ -1,0 +1,2 @@
+protocol,model,test_subject,n_test,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+random,mlp,mixed,218,0.8990825688073395,0.8810541310541312,0.871718576195773,0.8810541310541312,0.8754982400409798,0.9006891491421245

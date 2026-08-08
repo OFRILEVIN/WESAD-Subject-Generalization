@@ -1,0 +1,2 @@
+model,protocol,n_folds,accuracy_mean,accuracy_std,balanced_accuracy_mean,balanced_accuracy_std,macro_precision_mean,macro_precision_std,macro_recall_mean,macro_recall_std,macro_f1_mean,macro_f1_std,weighted_f1_mean,weighted_f1_std
+logreg,random,1,0.6743119266055045,0.0,0.676068376068376,0.0,0.6452950129823619,0.0,0.676068376068376,0.0,0.6433790118142249,0.0,0.6892947272389783,0.0
